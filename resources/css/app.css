@@ -1,3 +1,69 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* -- CSS UNTUK LAYOUT BARU -- */
+
+/* Efek Diagonal pada Section */
+.diagonal-section {
+    clip-path: polygon(0 5%, 100% 0, 100% 95%, 0 100%);
+}
+.diagonal-section-top {
+    clip-path: polygon(0 5%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Style untuk Service Item Vertikal */
+@layer components {
+    .service-item {
+        @apply flex items-center space-x-4 sm:space-x-8 p-6 border border-gray-800 rounded-lg transition-all duration-300 cursor-pointer hover:bg-gray-800 hover:border-red-500/50 hover:shadow-2xl hover:shadow-red-900/20;
+    }
+    .service-item .icon-arrow {
+        @apply ml-auto text-gray-600 text-xl transition-transform duration-300;
+    }
+    .service-item:hover .icon-arrow {
+        @apply text-red-500 translate-x-2;
+    }
+}
+
+/* Efek Navbar Saat Scroll */
+#navbar {
+    background: transparent;
+}
+#navbar.scrolled {
+    background-color: rgba(17, 24, 39, 0.85); /* bg-gray-900 with opacity */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid theme('colors.gray.800');
+    @apply h-20; /* Ukuran navbar mengecil saat scroll */
+}
+
+/* New: Keyframe Animations for Hero Section */
+@keyframes pulse-slow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+}
+
+@keyframes pulse-fast {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s infinite ease-in-out;
+}
+
+.animate-pulse-fast {
+  animation: pulse-fast 2.5s infinite ease-in-out;
+}
