@@ -16,6 +16,16 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+// Tutorial Login
+Route::get('/tutorial-login', function () {
+    return view('tutorial.login');
+})->name('tutorial.login');
+
+// Tutorial Register
+Route::get('/tutorial-register', function () {
+    return view('tutorial.register');
+})->name('tutorial.register');
+
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');

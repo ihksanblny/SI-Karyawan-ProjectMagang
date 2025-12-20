@@ -4,7 +4,7 @@
             PT <span class="text-red-500">Reno Abirama Sakti</span>
         </a>
         <p class="mt-4 text-gray-400">
-            Jalan Perusahaan No. 123, Jakarta, Indonesia
+            Jalan Terusan Kayan No. 3A, Malang, Indonesia
         </p>
         <div class="mt-6 flex justify-center space-x-6">
             <a href="#" class="text-gray-400 hover:text-red-500 transition"><i class="fa-brands fa-facebook-f"></i></a>
